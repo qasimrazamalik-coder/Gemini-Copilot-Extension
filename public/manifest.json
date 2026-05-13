@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini AI Copilot",
+  "version": "1.0.0",
+  "description": "Your AI assistant for any webpage.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  }
+}

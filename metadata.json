@@ -1,0 +1,6 @@
+{
+  "name": "Gemini AI Copilot Extension",
+  "description": "A powerful Chrome extension that summarizes web pages, extracts key takeaways, and answers questions using Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
